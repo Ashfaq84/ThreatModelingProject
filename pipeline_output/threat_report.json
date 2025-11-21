@@ -1,34 +1,6 @@
 [
   {
-    "component": "WebServer",
-    "component_type": "component",
-    "stride": "Information Disclosure",
-    "dread_score": 5.2,
-    "dread_subscores": {
-      "Damage": 7,
-      "Reproducibility": 4,
-      "Exploitability": 5,
-      "AffectedUsers": 5,
-      "Discoverability": 3
-    },
-    "suggested_mitigation": "Restrict sensitive data exposure"
-  },
-  {
-    "component": "WebServer",
-    "component_type": "component",
-    "stride": "Denial of Service",
-    "dread_score": 5.2,
-    "dread_subscores": {
-      "Damage": 7,
-      "Reproducibility": 4,
-      "Exploitability": 5,
-      "AffectedUsers": 5,
-      "Discoverability": 3
-    },
-    "suggested_mitigation": "Implement resource limits and redundancy"
-  },
-  {
-    "component": "flow_WebServer_to_Database",
+    "component": "flow_Parser Exploit / RCE_to_Triggered Automated Analysis",
     "component_type": "dataflow",
     "stride": "Information Disclosure",
     "dread_score": 4.8,
@@ -42,57 +14,1373 @@
     "suggested_mitigation": "Encrypt the data in transit and validate endpoints"
   },
   {
-    "component": "WebServer",
-    "component_type": "component",
+    "component": "flow_Forged Webhook / Replay Attack_to_Triggered Automated Analysis",
+    "component_type": "dataflow",
+    "stride": "Information Disclosure",
+    "dread_score": 4.8,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 4,
+      "Exploitability": 4,
+      "AffectedUsers": 4,
+      "Discoverability": 6
+    },
+    "suggested_mitigation": "Encrypt the data in transit and validate endpoints"
+  },
+  {
+    "component": "flow_Exfiltrate Reports_to_View Annotated Diagram/Report",
+    "component_type": "dataflow",
+    "stride": "Information Disclosure",
+    "dread_score": 4.8,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 4,
+      "Exploitability": 4,
+      "AffectedUsers": 4,
+      "Discoverability": 6
+    },
+    "suggested_mitigation": "Encrypt the data in transit and validate endpoints"
+  },
+  {
+    "component": "Developer",
+    "component_type": "actor",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Developer",
+    "component_type": "actor",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Information Disclosure",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Denial of Service",
+    "dread_score": 4.6,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "Developer",
+    "component_type": "actor",
     "stride": "Spoofing",
-    "dread_score": 4.5,
+    "dread_score": 3.9,
     "dread_subscores": {
       "Damage": 6,
       "Reproducibility": 3,
       "Exploitability": 4,
-      "AffectedUsers": 5,
+      "AffectedUsers": 2,
       "Discoverability": 3
     },
     "suggested_mitigation": "Enforce authentication for user or system access"
   },
   {
-    "component": "WebServer",
-    "component_type": "component",
+    "component": "Developer",
+    "component_type": "actor",
     "stride": "Tampering",
-    "dread_score": 4.5,
+    "dread_score": 3.9,
     "dread_subscores": {
       "Damage": 6,
       "Reproducibility": 3,
       "Exploitability": 4,
-      "AffectedUsers": 5,
+      "AffectedUsers": 2,
       "Discoverability": 3
     },
     "suggested_mitigation": "Use code signing and integrity verification"
   },
   {
-    "component": "WebServer",
-    "component_type": "component",
+    "component": "Developer",
+    "component_type": "actor",
     "stride": "Elevation of Privilege",
-    "dread_score": 4.5,
+    "dread_score": 3.9,
     "dread_subscores": {
       "Damage": 6,
       "Reproducibility": 3,
       "Exploitability": 4,
-      "AffectedUsers": 5,
+      "AffectedUsers": 2,
       "Discoverability": 3
     },
     "suggested_mitigation": "Review access permissions"
   },
   {
-    "component": "WebServer",
-    "component_type": "component",
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Spoofing",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Tampering",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Elevation of Privilege",
+    "dread_score": 3.9,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "Developer",
+    "component_type": "actor",
     "stride": "Repudiation",
-    "dread_score": 3.8,
+    "dread_score": 3.2,
     "dread_subscores": {
       "Damage": 5,
       "Reproducibility": 2,
       "Exploitability": 3,
-      "AffectedUsers": 5,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Security Analyst",
+    "component_type": "actor",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Administrator",
+    "component_type": "actor",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "CI/CD Pipeline",
+    "component_type": "actor",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Attacker",
+    "component_type": "actor",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Upload Artifact",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Triggered Automated Analysis",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "View Annotated Diagram/Report",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Create ticket for high severity threat",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Manage Template and rules",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Configure CI/CD Integration",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Audit & Review Logs",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Exfiltrate Reports",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Forged Webhook / Replay Attack",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Poisoned Artifact Upload",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  },
+  {
+    "component": "Parser Exploit / RCE",
+    "component_type": "usecase",
+    "stride": "Repudiation",
+    "dread_score": 3.2,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 2,
       "Discoverability": 3
     },
     "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
