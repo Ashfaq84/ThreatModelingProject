@@ -1,0 +1,358 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="ap8lovvP4Vf8xhJQf9DW">
+    <mxGraphModel dx="1665" dy="744" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="emDh__xMNs5nMdIrjetr-1" value="Developer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="50" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-2" value="CI/CD Pipeline" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="160" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-3" value="Web UI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="270" y="40" width="100" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-4" value="API Gateway" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="380" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-5" value="Parsing Engine" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="490" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-6" value="STRIDE/DREAD Engine" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="600" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-7" value="Reporting Module&amp;nbsp;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="710" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-8" value="Ticketing Module" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="820" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-9" value="Project Management System" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="930" y="40" width="100" height="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-10" value="Audit Log" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="1040" y="40" width="100" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="150" as="sourcePoint" />
+            <mxPoint x="150" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-12" value="Upload Artifact" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="128" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-13" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt; &amp;lt;&amp;lt;integrity&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="148" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-14" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="150" as="sourcePoint" />
+            <mxPoint x="370" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-15" value="Post/Upload" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="320" y="128" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-16" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="310" y="148" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-17" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="150" as="sourcePoint" />
+            <mxPoint x="480" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-18" value="LogUploadEvent()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="970" y="128" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-20" value="&amp;lt;&amp;lt;auditable&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="980" y="148" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-21" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="190" as="sourcePoint" />
+            <mxPoint x="480" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-22" value="StartParse(artifact)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="425" y="168" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-24" value="&amp;lt;&amp;lt;sandboxed&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="425" y="188" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-26" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="190" as="sourcePoint" />
+            <mxPoint x="590" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-27" value="StoreModel(model)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="530" y="168" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-28" value="&amp;lt;&amp;lt;integrity&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="545" y="188" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="190" as="sourcePoint" />
+            <mxPoint x="700" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-30" value="GenerateReport(Threats)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="640" y="158" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-31" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="640" y="188" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-32" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="760" y="240" as="sourcePoint" />
+            <mxPoint x="810" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-33" value="ReportReady()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="208" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-34" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="238" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-35" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210.5" y="400" as="sourcePoint" />
+            <mxPoint x="430" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-36" value="WebhookPush(commit)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="295.5" y="370" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-37" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="330.5" y="398" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-38" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430.5" y="400" as="sourcePoint" />
+            <mxPoint x="540" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-39" value="QueueParseJob()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="430.5" y="370" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-40" value="&amp;lt;&amp;lt;rate-limit&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="425.5" y="398" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-41" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540.5" y="400" as="sourcePoint" />
+            <mxPoint x="650" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-42" value="StoreModel()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="550.5" y="370" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-43" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650.5" y="400" as="sourcePoint" />
+            <mxPoint x="760" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-44" value="GenerateReport()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="650.5" y="370" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-45" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="760.5" y="450" as="sourcePoint" />
+            <mxPoint x="210" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-46" value="StatusCallback(result)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="210.5" y="425" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-47" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230.5" y="450" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-48" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100.5" y="622" as="sourcePoint" />
+            <mxPoint x="320" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-49" value="Login(username, password)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="140.5" y="590" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-50" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="200.5" y="620" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-51" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320.5" y="622" as="sourcePoint" />
+            <mxPoint x="430" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-52" value="Authenticate()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="325.5" y="590" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-53" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="315.5" y="620" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-54" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100.5" y="672" as="sourcePoint" />
+            <mxPoint x="430" y="672" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-55" value="GET /report/{id}" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="205.5" y="650" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-57" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220.5" y="672" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-58" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430.5" y="672" as="sourcePoint" />
+            <mxPoint x="760" y="672" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-59" value="FetchReport()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="650.5" y="640" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-60" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="650.5" y="672" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-61" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430.5" y="722" as="sourcePoint" />
+            <mxPoint x="1090" y="722" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-63" value="LogAccess()" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="985.5" y="692" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-64" value="&amp;lt;&amp;lt;auditable&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="980.5" y="722" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-65" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="890" as="sourcePoint" />
+            <mxPoint x="700" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-66" value="CreateTicket(issue=high)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="680" y="858" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-67" value="&amp;lt;&amp;lt;auth&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="760" y="888" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-68" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="870" y="890" as="sourcePoint" />
+            <mxPoint x="920" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-69" value="OpenIssue(payload)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="855.5" y="858" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-70" value="&amp;lt;&amp;lt;integrity&amp;gt;&amp;gt;&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="870" y="888" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-71" value="&amp;lt;&amp;lt;confidentiality&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="865.5" y="910" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-72" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="980" as="sourcePoint" />
+            <mxPoint x="150" y="930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-73" value="SeeTicket, ApplyFix" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="855" y="950" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-74" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="1020" as="sourcePoint" />
+            <mxPoint x="150" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-75" value="PushCommit(patch)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90.5" y="998" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-76" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="1020" as="sourcePoint" />
+            <mxPoint x="260" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-77" value="WebhookPush(patch)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="300" y="998" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-78" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="emDh__xMNs5nMdIrjetr-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="1020" as="sourcePoint" />
+            <mxPoint x="700" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-79" value="CloseTicket(issue_id)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="690" y="990" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-80" value="&amp;lt;&amp;lt;auditable&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="750" y="1020" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-81" value="" style="swimlane;startSize=0;fillColor=#B9E0A5;" vertex="1" parent="1">
+          <mxGeometry x="30" y="103" width="1100" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-86" value="Flow 1 – Manual Upload &amp;amp; Threat Analysis" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-90;" vertex="1" parent="emDh__xMNs5nMdIrjetr-81">
+          <mxGeometry x="-30" y="85" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-94" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="emDh__xMNs5nMdIrjetr-81">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="890" y="1031" as="sourcePoint" />
+            <mxPoint x="895" y="-93" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-82" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="330" width="1100" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-87" value="Flow 2 – CI/CD Triggered Analysis" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-90;" vertex="1" parent="emDh__xMNs5nMdIrjetr-82">
+          <mxGeometry x="-30" y="60" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-83" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="555" width="1100" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-88" value="Flow 3 – Authentication &amp;amp; RBAC Report Access" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-90;" vertex="1" parent="emDh__xMNs5nMdIrjetr-83">
+          <mxGeometry x="-30" y="75" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-84" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="850" width="1100" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-89" value="Flow 4 – High-Severity Threat → Ticket &amp;amp; Fix Verification" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-90;" vertex="1" parent="emDh__xMNs5nMdIrjetr-84">
+          <mxGeometry x="-30" y="89" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-90" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="1134" as="sourcePoint" />
+            <mxPoint x="265" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-91" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="1130" as="sourcePoint" />
+            <mxPoint x="920" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-95" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="265" y="10" as="sourcePoint" />
+            <mxPoint x="925" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-96" value="&amp;lt;&amp;lt;untrusted&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="150" y="8" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="emDh__xMNs5nMdIrjetr-97" value="&amp;lt;&amp;lt;trusted&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="295.5" y="8" width="90" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

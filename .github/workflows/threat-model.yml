@@ -1,0 +1,29 @@
+name: Threat Modeling
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - uses: actions/setup-python@v4
+        with:
+          python-version: 3.11
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get install -y graphviz
+
+      - name: Run Threat Analysis
+        run: python threat_cli.py uml design.uml
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: threat-output
+          path: pipeline_output/

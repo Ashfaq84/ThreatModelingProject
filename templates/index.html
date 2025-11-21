@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Threat Modeling Toolkit</title>
+
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f7fa;
+        color: #333;
+      }
+
+      header {
+        background: #283593;
+        color: white;
+        padding: 20px 30px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 40px;
+      }
+
+      input[type="file"],
+      select {
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+        background: #fafafa;
+      }
+
+      button {
+        padding: 12px;
+        background: #3949ab;
+        color: white;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+
+      button:hover {
+        background: #1e2f78;
+      }
+
+      h2 {
+        margin-top: 20px;
+        font-size: 24px;
+        border-bottom: 2px solid #3949ab;
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+
+      .threat {
+        background: #fafbff;
+        border: 1px solid #d8dffc;
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 50, 0.05);
+      }
+
+      .threat h3 {
+        color: #283593;
+        font-size: 20px;
+      }
+
+      .download-link {
+        margin-top: 25px;
+        display: inline-block;
+        padding: 12px 20px;
+        background: #00bfa5;
+        color: white;
+        font-size: 16px;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: 0.2s;
+      }
+
+      .download-link:hover {
+        background: #008f7a;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>Threat Modeling Toolkit</header>
+
+    <div class="container">
+      <form method="POST" enctype="multipart/form-data">
+        <label><strong>Select Files:</strong></label>
+        <input type="file" name="files[]" multiple required />
+
+        <label><strong>Select Type(s):</strong></label>
+        <select name="types[]" multiple required>
+          <option value="uml">UML</option>
+          <option value="openapi">OpenAPI</option>
+          <option value="iac">IaC</option>
+          <option value="source">Source Code</option>
+        </select>
+
+        <button type="submit">Upload & Analyze</button>
+      </form>
+
+      {% if threats %}
+      <h2>Threat Report</h2>
+
+      {% for t in threats %}
+      <div class="threat">
+        <h3>
+          Threat: {{ t['findings'][0]['title'] if t['findings'] else t['stride']
+          }}
+        </h3>
+
+        <p>
+          <strong>Detected:</strong> {{ t['component'] }} ({{
+          t['component_type'] }})
+        </p>
+
+        <p><strong>DREAD Score:</strong> {{ t['dread_score'] }}</p>
+
+        <p>
+          <strong>Mitigation:</strong>
+          {{ t['suggested_mitigation'] }}
+        </p>
+      </div>
+      {% endfor %}
+
+      <a class="download-link" href="{{ url_for('download_report') }}">
+        Download Full Threat Report
+      </a>
+      {% endif %} {% if diagram_filename %}
+      <h2>Annotated Diagram</h2>
+      <img
+        src="{{ url_for('download_file', filename=diagram_filename) }}"
+        alt="Annotated Diagram"
+        style="max-width: 100%; border: 1px solid #ccc; margin-top: 10px"
+      />
+      {% endif %}
+    </div>
+  </body>
+</html>

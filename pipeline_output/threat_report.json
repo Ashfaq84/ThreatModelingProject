@@ -1,0 +1,100 @@
+[
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Information Disclosure",
+    "dread_score": 5.2,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Restrict sensitive data exposure"
+  },
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Denial of Service",
+    "dread_score": 5.2,
+    "dread_subscores": {
+      "Damage": 7,
+      "Reproducibility": 4,
+      "Exploitability": 5,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Implement resource limits and redundancy"
+  },
+  {
+    "component": "flow_WebServer_to_Database",
+    "component_type": "dataflow",
+    "stride": "Information Disclosure",
+    "dread_score": 4.8,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 4,
+      "Exploitability": 4,
+      "AffectedUsers": 4,
+      "Discoverability": 6
+    },
+    "suggested_mitigation": "Encrypt the data in transit and validate endpoints"
+  },
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Spoofing",
+    "dread_score": 4.5,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enforce authentication for user or system access"
+  },
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Tampering",
+    "dread_score": 4.5,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Use code signing and integrity verification"
+  },
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Elevation of Privilege",
+    "dread_score": 4.5,
+    "dread_subscores": {
+      "Damage": 6,
+      "Reproducibility": 3,
+      "Exploitability": 4,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Review access permissions"
+  },
+  {
+    "component": "WebServer",
+    "component_type": "component",
+    "stride": "Repudiation",
+    "dread_score": 3.8,
+    "dread_subscores": {
+      "Damage": 5,
+      "Reproducibility": 2,
+      "Exploitability": 3,
+      "AffectedUsers": 5,
+      "Discoverability": 3
+    },
+    "suggested_mitigation": "Enable audit logging and immutable logs for all actions"
+  }
+]
