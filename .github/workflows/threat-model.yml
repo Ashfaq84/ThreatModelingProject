@@ -20,8 +20,31 @@ jobs:
           pip install -r requirements.txt
           sudo apt-get install -y graphviz
 
-      - name: Run Threat Analysis
-        run: python threat_cli.py uml design.uml
+      - name: Run Threat Analysis for all input files
+        run: |
+          mkdir -p pipeline_output
+          # Loop through all files in the 'inputs' folder
+          for f in inputs/*; do
+            filename=$(basename "$f")
+            ext="${filename##*.}"
+            
+            # Determine parser type based on extension
+            if [[ "$ext" == "uml" ]]; then
+              parser="uml"
+            elif [[ "$ext" == "yaml" || "$ext" == "yml" ]]; then
+              parser="openapi"
+            elif [[ "$ext" == "tf" ]]; then
+              parser="iac"
+            elif [[ "$ext" == "py" ]]; then
+              parser="source"
+            else
+              echo "Skipping unknown file type: $filename"
+              continue
+            fi
+
+            echo "[INFO] Processing $filename with parser $parser"
+            python threat_cli.py "$parser" "$f"
+          done
 
       - uses: actions/upload-artifact@v4
         with:
