@@ -29,13 +29,13 @@ jobs:
             ext="${filename##*.}"
             
             # Determine parser type based on extension
-            if [[ "$ext" == "uml" ]]; then
+            if [[ "$ext" == "uml" || "$ext" == "drawio" || "$ext" == "xml" ]]; then
               parser="uml"
             elif [[ "$ext" == "yaml" || "$ext" == "yml" ]]; then
               parser="openapi"
             elif [[ "$ext" == "tf" ]]; then
               parser="iac"
-            elif [[ "$ext" == "py" ]]; then
+            elif [[ "$ext" == "py" || "$ext" == "cpp" || "$ext" == "c" || "$ext" == "java" ]]; then
               parser="source"
             else
               echo "Skipping unknown file type: $filename"
