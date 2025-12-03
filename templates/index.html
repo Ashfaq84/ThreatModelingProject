@@ -4,102 +4,156 @@
     <title>Threat Modeling Toolkit</title>
 
     <style>
-      body {
-        font-family: "Segoe UI", Arial, sans-serif;
-        margin: 0;
-        padding: 0;
-        background: #f5f7fa;
-        color: #333;
-      }
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-      header {
-        background: #283593;
-        color: white;
-        padding: 20px 30px;
-        text-align: center;
-        font-size: 28px;
-        font-weight: bold;
-        letter-spacing: 1px;
-      }
+  body {
+    font-family: 'Inter', "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #eef2f7;
+    color: #333;
+  }
 
-      .container {
-        max-width: 900px;
-        margin: 30px auto;
-        background: white;
-        padding: 25px;
-        border-radius: 12px;
-        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
-      }
+  header {
+    background: linear-gradient(90deg, #3949ab, #5c6bc0);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
 
-      form {
-        display: flex;
-        flex-direction: column;
-        gap: 15px;
-        margin-bottom: 40px;
-      }
+  .container {
+    max-width: 960px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+  }
 
-      input[type="file"],
-      select {
-        padding: 12px;
-        border: 1px solid #ccc;
-        border-radius: 6px;
-        font-size: 15px;
-        background: #fafafa;
-      }
+  .container:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  }
 
-      button {
-        padding: 12px;
-        background: #3949ab;
-        color: white;
-        font-size: 16px;
-        border: none;
-        border-radius: 6px;
-        cursor: pointer;
-        transition: 0.2s;
-      }
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 50px;
+  }
 
-      button:hover {
-        background: #1e2f78;
-      }
+  input[type="file"],
+  select {
+    padding: 14px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fdfdfd;
+    transition: border 0.2s, box-shadow 0.2s;
+  }
 
-      h2 {
-        margin-top: 20px;
-        font-size: 24px;
-        border-bottom: 2px solid #3949ab;
-        display: inline-block;
-        padding-bottom: 5px;
-      }
+  input[type="file"]:focus,
+  select:focus {
+    border-color: #3949ab;
+    box-shadow: 0 0 0 2px rgba(57, 73, 171, 0.2);
+    outline: none;
+  }
 
-      .threat {
-        background: #fafbff;
-        border: 1px solid #d8dffc;
-        padding: 20px;
-        margin: 15px 0;
-        border-radius: 10px;
-        box-shadow: 0 2px 8px rgba(0, 0, 50, 0.05);
-      }
+  button {
+    padding: 14px;
+    background: #3949ab;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
 
-      .threat h3 {
-        color: #283593;
-        font-size: 20px;
-      }
+  button:hover {
+    background: #1e2f78;
+  }
 
-      .download-link {
-        margin-top: 25px;
-        display: inline-block;
-        padding: 12px 20px;
-        background: #00bfa5;
-        color: white;
-        font-size: 16px;
-        text-decoration: none;
-        border-radius: 6px;
-        transition: 0.2s;
-      }
+  h2 {
+    margin-top: 30px;
+    font-size: 26px;
+    border-bottom: 3px solid #3949ab;
+    display: inline-block;
+    padding-bottom: 6px;
+    color: #283593;
+  }
 
-      .download-link:hover {
-        background: #008f7a;
-      }
-    </style>
+  .threat {
+    background: #f7f8ff;
+    border-left: 5px solid #3949ab;
+    padding: 22px 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0, 0, 50, 0.05);
+    transition: 0.2s;
+  }
+
+  .threat:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 50, 0.08);
+  }
+
+  .threat h3 {
+    color: #283593;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .threat p {
+    font-size: 15px;
+    margin: 5px 0;
+    line-height: 1.5;
+  }
+
+  .download-link {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 24px;
+    background: #00bfa5;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+
+  .download-link:hover {
+    background: #008f7a;
+  }
+
+  img {
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-top: 15px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  }
+
+  @media (max-width: 600px) {
+    .container {
+      padding: 25px 20px;
+    }
+
+    header {
+      font-size: 26px;
+    }
+  }
+</style>
+
+
+    
   </head>
 
   <body>
@@ -107,6 +161,8 @@
 
     <div class="container">
       <form method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
         <label><strong>Select Files:</strong></label>
         <input type="file" name="files[]" multiple required />
 
