@@ -1,0 +1,10 @@
+@startuml
+actor User
+component "Web App" as Web
+component "API Server" as API
+database "User DB" as DB
+
+User --> Web : uses
+Web --> API : REST request
+API --> DB : read/write data
+@enduml
